@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NovaWeb Studio | Kontakt</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <div class="nav-kontejner">
+      <a href="index.html" class="brend">
+        <img src="slike/logo.svg" alt="NovaWeb Logo">
+        <span>NovaWeb Studio</span>
+      </a>
+      <input type="checkbox" id="meni-prekidac" class="meni-prekidac">
+      <label for="meni-prekidac" class="meni-dugme">&#9776;</label>
+      <nav>
+        <ul>
+          <li><a href="index.html">Početna</a></li>
+          <li><a href="usluge.html">Usluge</a></li>
+          <li><a href="o-nama.html">O nama</a></li>
+          <li><a href="kontakt.html" class="aktivan">Kontakt</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <h1 class="sekcija-naslov">Kontaktirajte nas</h1>
+    <p class="sekcija-podnaslov">Pošaljite nam upit putem forme ispod i odgovorićemo vam u najkraćem mogućem roku.</p>
+
+    <div class="kontakt-omotač">
+      <div class="kontakt-info">
+        <h2>Informacije</h2>
+        <p>Stojimo vam na raspolaganju za sva pitanja u vezi sa izradom i održavanjem web sajtova.</p>
+        <ul class="kontakt-detalji">
+          <li>Adresa: Bulevar oslobođenja 45, Novi Sad</li>
+          <li>Telefon: +381 21 555 333</li>
+          <li>Email: kontakt@novawebstudio.rs</li>
+          <li>Radno vreme: Ponedeljak – Petak, 09:00 – 17:00</li>
+        </ul>
+      </div>
+
+      <form class="kontakt-forma" action="#" method="post">
+        <div class="polje-grupa">
+          <label for="ime">Ime i prezime</label>
+          <input type="text" id="ime" name="ime" placeholder="Unesite vaše ime i prezime" required>
+        </div>
+
+        <div class="polje-grupa">
+          <label for="email">Email adresa</label>
+          <input type="email" id="email" name="email" placeholder="vas.email@primer.com" required>
+        </div>
+
+        <div class="polje-grupa">
+          <label for="usluga">Izaberite uslugu</label>
+          <select id="usluga" name="usluga">
+            <option value="prezentacioni">Prezentacioni web sajt</option>
+            <option value="redizajn">Redizajn postojećeg sajta</option>
+            <option value="podrska">Tehnička podrška</option>
+          </select>
+        </div>
+
+        <div class="polje-grupa">
+          <label for="poruka">Vaša poruka</label>
+          <textarea id="poruka" name="poruka" rows="5" placeholder="Opišite ukratko vaš projekat..." required></textarea>
+        </div>
+
+        <button type="submit" class="dugme">Pošalji poruku</button>
+      </form>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 NovaWeb Studio. Sva prava zadržana.</p>
+  </footer>
+</body>
+</html>
